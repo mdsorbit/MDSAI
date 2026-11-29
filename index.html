@@ -22,6 +22,40 @@ h1{text-shadow:0 0 38px rgba(86,137,255,.18)}
 .nav button.active,.nav button:hover{background:rgba(42,75,135,.35);border-color:rgba(110,157,255,.3)}
 .foot{color:#8297ba}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* MDSAI ORBIT EXPERIENCE — full interface skin */
+#orbit3d{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;display:block}
+#orbit-universe{display:none}
+body{background:#02040d!important;overflow-x:hidden}
+body:after{content:"";position:fixed;inset:0;z-index:1;pointer-events:none;background:radial-gradient(ellipse at 52% 35%,transparent 0%,rgba(2,4,13,.15) 45%,rgba(2,4,13,.82) 100%)}
+.app{z-index:2;grid-template-columns:270px minmax(0,1fr);gap:0}
+.side{background:rgba(4,8,22,.72)!important;border-right:1px solid rgba(119,151,255,.18)!important;backdrop-filter:blur(28px)!important;padding:26px 18px}
+.brand{font-size:15px;letter-spacing:.2px}.brand .logo{border-radius:14px;background:linear-gradient(145deg,#4edfff,#647bff 55%,#bd6cff);box-shadow:0 0 34px #577cff88, inset 0 1px 8px #fff8}
+.new{background:linear-gradient(110deg,rgba(70,111,255,.25),rgba(165,91,255,.16));border:1px solid #7595ff55;border-radius:13px;box-shadow:0 0 25px #446bff18}
+.nav button{border-radius:12px;padding:13px 12px;font-size:13px;transition:.2s}.nav button.active,.nav button:hover{background:linear-gradient(100deg,#426bff35,#9c62ff20)!important;border-color:#7898ff55!important;box-shadow:inset 3px 0 #83a5ff,0 5px 24px #345bff18}
+.status{border-color:#7895ff22}
+.main{min-height:100vh;background:transparent}.top{height:76px;padding:0 clamp(16px,4vw,48px);background:rgba(5,8,22,.38);border-color:#829fff22;backdrop-filter:blur(20px)}
+.content{max-width:1120px;padding:clamp(30px,6vw,78px) clamp(18px,5vw,62px) 40px}
+.tag{letter-spacing:2px;text-transform:uppercase;background:#182b594c;border-color:#8aa8ff55;color:#c7d8ff;padding:8px 15px;box-shadow:0 0 30px #517cff22}
+h1{font-size:clamp(42px,7vw,82px);letter-spacing:-3px;line-height:.99;margin:28px 0 20px;text-shadow:0 0 60px #5d83ff55}
+.gradient{background:linear-gradient(100deg,#fff 0%,#a9c6ff 28%,#b49aff 65%,#65e8f4 100%);background-clip:text}
+.intro{font-size:clamp(14px,1.5vw,17px);line-height:1.8;color:#b3c2e0;max-width:660px}
+.cards{gap:16px;margin:42px 0 26px}
+.card{position:relative;overflow:hidden;min-height:142px;padding:22px;border-radius:19px;background:linear-gradient(145deg,rgba(19,32,69,.7),rgba(7,13,31,.65))!important;border:1px solid #8aaaff38!important;box-shadow:0 15px 55px #0005,inset 0 1px #ffffff12!important;backdrop-filter:blur(18px)!important}
+.card:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 0 0,#7397ff20,transparent 65%);pointer-events:none}
+.card:hover{transform:translateY(-6px)!important;border-color:#9bbaffaa!important;box-shadow:0 18px 55px #3f69ff30!important}
+.ico{font-size:27px;color:#a9c6ff;filter:drop-shadow(0 0 12px #7da5ff)}
+.card b{font-size:15px;letter-spacing:.2px}.card p{line-height:1.6;color:#a8b8d8}
+.workspace{border-radius:22px!important;padding:clamp(17px,3vw,28px)!important;background:linear-gradient(145deg,rgba(15,27,58,.82),rgba(5,10,25,.82))!important;border:1px solid #90adff4a!important;box-shadow:0 25px 80px #0007,0 0 55px #416dff18!important;backdrop-filter:blur(24px)!important}
+.workhead{font-size:15px}.pill{letter-spacing:1.5px;padding:6px 12px}
+.composer{border-radius:16px!important;background:rgba(2,7,20,.8)!important;border-color:#819fff55!important;padding:14px}
+.composer:focus-within{border-color:#9bb8ff!important;box-shadow:0 0 0 3px #6c8dff20,0 0 28px #547cff22}
+.composer textarea{min-height:78px}.send{border-radius:12px!important;padding:13px 19px!important}
+.output{border-color:#829fff55;background:#0b1730;border-radius:15px}
+.recent{margin-top:35px}.recent b{letter-spacing:2px;color:#91a9d5}.recent div{border-color:#8aaaff22}
+.foot{color:#8295bb}
+@media(max-width:720px){.app{display:block}.side{z-index:8}.content{padding:34px 17px 30px}.cards{grid-template-columns:1fr;gap:11px;margin:30px 0 20px}.card{min-height:unset;padding:17px;display:flex;align-items:center;gap:14px}.card .ico{min-width:30px}.card p{font-size:12px}.top{height:62px}h1{letter-spacing:-2px}.workspace{padding:16px!important}}
+
 </style></head><body><canvas id="orbit-universe" aria-hidden="true"></canvas><div class="app">
 <aside class="side" id="side"><div class="brand"><div class="logo">M</div><div>MDS AI Research<small>INTELLIGENCE WORKSPACE</small></div></div><button class="new" id="new">＋ &nbsp; New conversation</button><div><div class="label">WORKSPACE</div><nav class="nav"><button class="active" data-mode="chat">✦ &nbsp; AI Chat</button><button data-mode="search">⌕ &nbsp; Web Search</button><button data-mode="research">◎ &nbsp; Website Research</button><button data-mode="history">◷ &nbsp; Research History</button></nav></div><div class="status">● &nbsp; Frontend ready<br><small>Secure AI backend connection pending</small></div></aside>
 <main class="main"><header class="top"><div><button class="ghost mobile" id="menu">☰</button> <span class="crumb">Workspace / <b id="crumb">AI Chat</b></span></div><button class="ghost" id="clear">Clear</button></header>
@@ -46,4 +80,27 @@ function draw(t){if(paused)return;ctx.clearRect(0,0,w,h);const cx=w*.55,cy=h*.43
 resize();if(!matchMedia('(prefers-reduced-motion: reduce)').matches)raf=requestAnimationFrame(draw);addEventListener('resize',resize,{passive:true});document.addEventListener('visibilitychange',()=>{if(document.hidden){cancelAnimationFrame(raf);paused=true}else if(!matchMedia('(prefers-reduced-motion: reduce)').matches){paused=false;raf=requestAnimationFrame(draw)}});
 })();
 
-</script></body></html>
+</script>
+<script type="module">
+try{
+ const THREE=await import('https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js');
+ const canvas=document.createElement('canvas');canvas.id='orbit3d';document.body.prepend(canvas);
+ const renderer=new THREE.WebGLRenderer({canvas,alpha:true,antialias:false,powerPreference:'low-power'});
+ renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5));renderer.setSize(innerWidth,innerHeight);renderer.setClearColor(0x000000,0);
+ const scene=new THREE.Scene();const camera=new THREE.PerspectiveCamera(55,innerWidth/innerHeight,.1,1000);camera.position.set(0,0,95);
+ const count=5200,positions=new Float32Array(count*3),colors=new Float32Array(count*3),sizes=new Float32Array(count);
+ const c1=new THREE.Color('#4d7cff'),c2=new THREE.Color('#b77cff'),c3=new THREE.Color('#73e9ff');
+ for(let i=0;i<count;i++){const arm=i%4,rad=Math.pow(Math.random(),.62)*43,angle=arm*Math.PI/2+rad*.105+(Math.random()-.5)*.65;positions[i*3]=Math.cos(angle)*rad+(Math.random()-.5)*3;positions[i*3+1]=(Math.random()-.5)*(2+rad*.08);positions[i*3+2]=Math.sin(angle)*rad+(Math.random()-.5)*3;const col=c1.clone().lerp(c2,Math.random()*.55).lerp(c3,Math.random()*.22);colors.set([col.r,col.g,col.b],i*3);sizes[i]=Math.random()}
+ const geo=new THREE.BufferGeometry();geo.setAttribute('position',new THREE.BufferAttribute(positions,3));geo.setAttribute('color',new THREE.BufferAttribute(colors,3));
+ const mat=new THREE.PointsMaterial({size:.32,vertexColors:true,transparent:true,opacity:.88,depthWrite:false,blending:THREE.AdditiveBlending,sizeAttenuation:true});
+ const galaxy=new THREE.Points(geo,mat);scene.add(galaxy);
+ const core=new THREE.Mesh(new THREE.SphereGeometry(2.2,32,32),new THREE.MeshBasicMaterial({color:0x8baaff,transparent:true,opacity:.22}));scene.add(core);
+ const halo=new THREE.Mesh(new THREE.SphereGeometry(4.6,32,32),new THREE.MeshBasicMaterial({color:0x577cff,transparent:true,opacity:.055,side:THREE.BackSide}));scene.add(halo);
+ let pointerX=0,pointerY=0;addEventListener('pointermove',e=>{pointerX=(e.clientX/innerWidth-.5)*.12;pointerY=(e.clientY/innerHeight-.5)*.08},{passive:true});
+ addEventListener('resize',()=>{camera.aspect=innerWidth/innerHeight;camera.updateProjectionMatrix();renderer.setSize(innerWidth,innerHeight);renderer.setPixelRatio(Math.min(devicePixelRatio||1,1.5))},{passive:true});
+ let frame=0;function animate(){if(document.hidden)return;frame+=.0018;galaxy.rotation.y=frame*.5+pointerX;galaxy.rotation.x=Math.sin(frame*.35)*.07+pointerY;core.scale.setScalar(1+Math.sin(frame*3)*.07);renderer.render(scene,camera);requestAnimationFrame(animate)}
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)animate()});animate();
+}catch(e){console.warn('3D scene fallback',e)}
+</script>
+
+</body></html>
